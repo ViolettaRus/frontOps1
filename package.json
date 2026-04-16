@@ -1,0 +1,16 @@
+{
+  "name": "frontops-hw-server",
+  "version": "1.0.0",
+  "description": "Минимальный HTTP-сервер для задания (Node.js + Docker)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}

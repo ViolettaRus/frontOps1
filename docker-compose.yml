@@ -1,0 +1,11 @@
+# Запуск локально: docker compose up --build
+# На сервере: задайте IMAGE (образ из Docker Hub) или соберите из контекста.
+services:
+  web:
+    build: .
+    image: ${IMAGE:-frontops-hw-server:local}
+    ports:
+      - "${HOST_PORT:-3000}:3000"
+    environment:
+      PORT: "3000"
+    restart: unless-stopped
